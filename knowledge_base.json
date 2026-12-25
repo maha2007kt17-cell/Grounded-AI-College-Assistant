@@ -1,0 +1,53 @@
+{
+  "college_assistant": [
+    {
+      "id": 1,
+      "category": "General",
+      "question": "What is this assistant?",
+      "answer": "This is a Grounded AI College Assistant designed to answer college-related questions using its knowledge base.",
+      "keywords": ["assistant", "about", "introduction"]
+    },
+    {
+      "id": 2,
+      "category": "Academics",
+      "question": "What is a semester?",
+      "answer": "A semester is an academic period in which students study specific subjects and complete examinations.",
+      "keywords": ["semester", "academic", "subjects"]
+    },
+    {
+      "id": 3,
+      "category": "Academics",
+      "question": "What is a CGPA?",
+      "answer": "CGPA stands for Cumulative Grade Point Average. It represents a student's overall academic performance.",
+      "keywords": ["cgpa", "grades", "marks"]
+    },
+    {
+      "id": 4,
+      "category": "Programming",
+      "question": "What is Python?",
+      "answer": "Python is a high-level programming language used in software development, automation, and artificial intelligence.",
+      "keywords": ["python", "programming", "coding"]
+    },
+    {
+      "id": 5,
+      "category": "Programming",
+      "question": "What is Artificial Intelligence?",
+      "answer": "Artificial Intelligence is a technology that enables computers to perform tasks that normally require human intelligence.",
+      "keywords": ["ai", "artificial intelligence", "technology"]
+    },
+    {
+      "id": 6,
+      "category": "Programming",
+      "question": "What is a Data Structure?",
+      "answer": "A data structure is a way of organizing and storing data in a computer so that it can be accessed and modified efficiently.",
+      "keywords": ["data structure", "array", "stack", "queue"]
+    },
+    {
+      "id": 7,
+      "category": "General",
+      "question": "How can students prepare for exams?",
+      "answer": "Students can prepare by following a study schedule, revising lessons, practising questions, and reviewing important topics.",
+      "keywords": ["exam", "study", "preparation"]
+    }
+  ]
+}
